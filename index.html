@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLOBAL BIZ ACADEMY | Масштабирование и Системы</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <div class="loader">
+        <div class="loader-text">STRATEGY . SYSTEM . GROWTH</div>
+    </div>
+
+    <header class="main-nav">
+        <div class="logo">BIZ<span>GURU</span></div>
+        <nav>
+            <a href="#about">О нас</a>
+            <a href="#courses">Программы</a>
+            <a href="#method">Методология</a>
+            <a href="#experts">Эксперты</a>
+            <a href="#testimonials">Отзывы</a>
+        </nav>
+        <div class="nav-right">
+            <span class="lang">RU/EN</span>
+            <button class="btn-outline">Личный кабинет</button>
+        </div>
+    </header>
+
+    <main>
+ <section class="hero-full">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1 class="hero-title">
+            <span class="line">Проекты лидеров</span>
+            <span class="line">мирового рынка</span>
+        </h1>
+        <p class="hero-subtitle">
+            От операционного хаоса к четкой архитектуре бизнеса. <br> 
+            <span>Практическое обучение с менторами из Forbes.</span>
+        </p>
+        
+        <div class="action-row">
+            <button class="btn-shiny" id="startEducation">
+                <span>Начать обучение</span>
+                <div class="shimmer"></div>
+            </button>
+            
+            <div class="users-stats">
+                <div class="avatar-stack">
+                    <img src="https://i.pravatar.cc/100?u=1" alt="student">
+                    <img src="https://i.pravatar.cc/100?u=2" alt="student">
+                    <img src="https://i.pravatar.cc/100?u=3" alt="student">
+                    <div class="plus-circle">+</div>
+                </div>
+                <div class="stats-text">
+                    <span class="count">12,400+</span>
+                    <span class="label">активных студентов</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        </section>
+
+        <section id="about" class="about-section">
+            <video class="bg-video" autoplay muted loop playsinline>
+                <source src="https://effects1.ru/gif-kartinki/dengi/28" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="about-content">
+                <h2 class="title" data-scroll data-scroll-speed="1">О нас</h2>
+                <p data-scroll data-scroll-speed="0.5">Мы — не просто образовательная платформа, а сообщество лидеров, создающих будущее. Наша миссия — предоставить вам инструменты, менторство и нетворкинг для создания бизнеса мирового уровня.</p>
+                <div class="stats-grid">
+                    <div class="stat-item" data-scroll data-scroll-speed="0.8"><span class="num-animated" data-target="15">0</span><p>Лет на рынке</p></div>
+                    <div class="stat-item" data-scroll data-scroll-speed="0.6"><span class="num-animated" data-target="5000">0</span><p>Выпускников</p></div>
+                    <div class="stat-item" data-scroll data-scroll-speed="0.4"><span class="num-animated" data-target="98">0</span>%<p>Довольных клиентов</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="catalog-section">
+            <div class="section-header">
+                <h2>Направления обучения</h2>
+                <div class="filters">
+                    <button class="filter-btn active">Все</button>
+                    <button class="filter-btn">Масштабирование</button>
+                    <button class="filter-btn">Стартапы</button>
+                    <button class="filter-btn">Маркетинг</button>
+                    <button class="filter-btn">Финансы</button>
+                </div>
+            </div>
+
+            <div class="course-grid-extended">
+                <div class="course-card-premium" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=397223b4684f5edbfa7abcc565db7c52cdeb01aa-12480668-images-thumbs&n=13');"></div>
+                    <div class="card-info">
+                        <span class="duration">12 недель</span>
+                        <h3>Business Architect 2.0</h3>
+                        <p>Полная пересборка бизнес-процессов и выход из операционки.</p>
+                        <div class="card-footer">
+                            <span class="price">от 150 000 ₽</span>
+                            <button class="btn-arrow"> → </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card-premium" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=551b2749f235bc0b070077797e0b49b7_l-5678013-images-thumbs&n=13');"></div>
+                    <div class="card-info">
+                        <span class="duration">8 недель</span>
+                        <h3>Digital Marketing Pro</h3>
+                        <p>Освойте стратегии продвижения и привлечения клиентов в цифре.</p>
+                        <div class="card-footer">
+                            <span class="price">от 90 000 ₽</span>
+                            <button class="btn-arrow"> → </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card-premium" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=bf8f358987c94ccdeb0ddeb25611b6ed_l-5161869-images-thumbs&n=13');"></div>
+                    <div class="card-info">
+                        <span class="duration">10 недель</span>
+                        <h3>Финансовый Ум</h3>
+                        <p>Управление бюджетом, инвестиции и оптимизация расходов.</p>
+                        <div class="card-footer">
+                            <span class="price">от 120 000 ₽</span>
+                            <button class="btn-arrow"> → </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card-premium" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NjU0NzV8MHwxfHNlYXJjaHw1NXx8YnVzaW5lc3MlMjBtZWV0aW5nfGVufDB8fHx8MTcxNzUwNDg4OXww&ixlib=rb-4.0.3&q=80&w=1080');"></div>
+                    <div class="card-info">
+                        <span class="duration">6 недель</span>
+                        <h3>Лидерство и Команда</h3>
+                        <p>Создание эффективной команды и развитие лидерских качеств.</p>
+                        <div class="card-footer">
+                            <span class="price">от 80 000 ₽</span>
+                            <button class="btn-arrow"> → </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card-premium" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NjU0NzV8MHwxfHNlYXJjaHwzMHx8YnVzaW5lc3MlMjBzdGFydHVwfGVufDB8fHx8MTcxNzUwNDg4OXww&ixlib=rb-4.0.3&q=80&w=1080');"></div>
+                    <div class="card-info">
+                        <span class="duration">10 недель</span>
+                        <h3>Стартап на Миллион</h3>
+                        <p>Как запустить прибыльный стартап с нуля и привлечь инвестиции.</p>
+                        <div class="card-footer">
+                            <span class="price">от 100 000 ₽</span>
+                            <button class="btn-arrow"> → </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card-premium" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card-image" style="background-image: url('https://avatars.mds.yandex.net/i?id=fcf19f303fe3a56b8f5f463b6d3d5fae_l-5234060-images-thumbs&n=13');"></div>
+                    <div class="card-info">
+                        <span class="duration">7 недель</span>
+                        <h3>Продажи B2B</h3>
+                        <p>Мастерство корпоративных продаж и построение долгосрочных отношений.</p>
+                        <div class="card-footer">
+                            <span class="price">от 85 000 ₽</span>
+                            <button class="btn-arrow"> → </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="methodology" id="method">
+            <div class="sticky-container">
+                <div class="method-left">
+                    <h2>Как проходит <br> обучение?</h2>
+                </div>
+                <div class="method-right">
+                    <div class="step-box" data-step="01">
+                        <h3>Диагностика</h3>
+                        <p>Анализируем текущие показатели вашего бизнеса и находим "узкие места".</p>
+                    </div>
+                    <div class="step-box" data-step="02">
+                        <h3>Стратегия</h3>
+                        <p>Разрабатываем план внедрения изменений на 6 месяцев вперед.</p>
+                    </div>
+                    <div class="step-box" data-step="03">
+                        <h3>Внедрение</h3>
+                        <p>Еженедельные спринты с трекером для реализации задач.</p>
+                    </div>
+                    <div class="step-box" data-step="04">
+                        <h3>Масштабирование</h3>
+                        <p>Выстраиваем системы для кратного увеличения оборота и прибыли.</p>
+                    </div>
+                    <div class="step-box" data-step="05">
+                        <h3>Автоматизация</h3>
+                        <p>Освобождаем ваше время от рутины с помощью современных IT-решений.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section">
+            <h2 class="section-title">Что говорят наши выпускники</h2>
+            <div class="testimonial-carousel">
+                <div class="testimonial-card" data-aos="zoom-in">
+                    <p class="quote">"За 3 месяца работы по методологии Academy мой доход вырос в 4 раза! Это просто невероятно!"</p>
+                    <div class="client-info">
+                        <img src="https://avatars.mds.yandex.net/i?id=ec1355175d291ac9829b494d6a36250f_l-5220447-images-thumbs&n=13" alt="Client 1">
+                        <div>
+                            <h4>Иван Иванов</h4>
+                            <span>Основатель "ТехноПарк"</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="200">
+                    <p class="quote">"Я получил не просто знания, а целую экосистему поддержки и мощный нетворкинг. Мой бизнес вышел на новый уровень."</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NjU0NzV8MHwxfHNlYXJjaHw1fHxwZXJzb258ZW58MHx8fHwxNzE3NTA4Njg0fDA&ixlib=rb-4.0.3&q=80&w=1080" alt="Client 2">
+                        <div>
+                            <h4>Мария Петрова</h4>
+                            <span>Директор "Global Connect"</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="400">
+                    <p class="quote">"Сначала сомневался, но результат превзошел все ожидания. Отличные менторы, четкая программа. Рекомендую!"</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NjU0NzV8MHwxfHNlYXJjaHwyMHx8bWFuJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzE3NTA4NjQ0fDA&ixlib=rb-4.0.3&q=80&w=1080" alt="Client 3">
+                        <div>
+                            <h4>Алексей Сидоров</h4>
+                            <span>CEO "StartUp Boost"</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><section id="cta" class="cta-section">
+   </section>
+        <section  id="cta"   class="cta-section">
+            <h2 data-aos="fade-up">Готовы масштабировать свой бизнес?</h2>
+            <p data-aos="fade-up" data-aos-delay="200">Оставьте заявку и получите бесплатную консультацию от нашего эксперта.</p>
+            <button class="btn-filled" data-aos="fade-up" data-aos-delay="400">Получить консультацию</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="col-logo">
+                <div class="logo">BIZ<span>GURU</span></div>
+                <p>© 2026 C новым годом 31дек отправил задание в группу в 2:15 </p>
+            </div>
+            <div class="col-links">
+                <h4>Компания</h4>
+                <a href="#about">О нас</a>
+                <a href="#">Карьера</a>
+                <a href="#">Контакты</a>
+            </div>
+            <div class="col-links">
+                <h4>Программы</h4>
+                <a href="#courses">Все курсы</a>
+                <a href="#">Стартапы</a>
+                <a href="#">Маркетинг</a>
+            </div>
+            <div class="col-social">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="#">FB</a>
+                    <a href="#">VK</a>
+                    <a href="#">TG</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3>Вход в систему</h3>
+        <form id="loginForm">
+            <input type="text" id="username" placeholder="Логин" required>
+            <input type="password" id="password" placeholder="Пароль" required>
+            <button type="submit" class="btn-filled">Войти</button>
+        </form>
+        <p id="loginError" style="color: #ff4d4d; margin-top: 10px; display: none;">Неверный логин или пароль</p>
+    </div>
+</div>
+</body>
+</html>
